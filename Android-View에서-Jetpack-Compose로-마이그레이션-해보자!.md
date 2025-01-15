@@ -1,5 +1,4 @@
 
-# Android View에서 Jetpack Compose로 마이그레이션 해보자!
 
 이전에 개발한 행운복권 앱은 Android View를 사용하여 UI를 개발했다. 그러나 UI 개발을 더 쉽게 하고 코드의 가독성과 유지보수성을 향상시키기 위해 Jetpack Compose로의 마이그레이션을 진행하게 되었다.  
 
